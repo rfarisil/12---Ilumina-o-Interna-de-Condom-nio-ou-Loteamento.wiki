@@ -49,6 +49,17 @@
 
 ![image](https://user-images.githubusercontent.com/124386955/236198610-d3eb716e-e42c-4152-8900-4a45dc2c4bd8.png)
 
+*Posteriormente iremos validar a atividade econômica no endpoint (/api/criarprojeto/consultaratividadeeconomica)*
+
+![image](https://user-images.githubusercontent.com/124386955/236199126-fd471376-c87a-4d2d-ad45-90836bf73698.png)
+
+*E na sequência sua natureza jurídica no endpoint (/api/criarprojeto/consultarnaturezajuridica)*
+
+![image](https://user-images.githubusercontent.com/124386955/236199193-8ed181be-d6f3-4098-ab7a-d99a6cfb5e3b.png)
+
+
+
+
 
 ## 1.8 Informar Dados de Carga
 
@@ -56,6 +67,10 @@
 
 
 ## 1.9 Confirmar Envio do Pedido 
+
+*No momento de confirmar pedido será realizado post no endpoints (/api/criarProjeto/validarprojeto)*
+
+*Depois iremos bater no endpoint (/api/criarprojeto)*
 
 ### Clique para Expandir Lista JSON
 <details><summary>Expandir</summary>

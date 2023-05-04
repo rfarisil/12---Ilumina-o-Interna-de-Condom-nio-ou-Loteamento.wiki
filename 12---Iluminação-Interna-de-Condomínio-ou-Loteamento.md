@@ -9,45 +9,46 @@
 
 ## 1.3 Deseja Realizar Orçamento Estimado? 
 
-*Após selecionar o tipo de atividade, terá um radio buton para escolher entre os tipos de orçamentos. Caso o projetista escolha Orçamento Estimado, será redirecionado a outro site [A DEFINIR]*
+*Após selecionar o tipo de atividade, terá um radio buton para escolher entre os tipos de orçamentos. Caso o projetista escolha Orçamento Estimado, será redirecionado a outro site*
 
 *Caso o projetista escolha Orçamento Conexão, seguirá para a etapa 1.4*
 
-
- 
-
-
-
 ##  1.4 Escolher entre Alterar Cadastro ou Cadastrar Iluminação. 
 
-*Nessa etapa podemos consultar um número de instalação existente nos endpoints (/api/instalação/numero/{numeroInstalacao}) e posteriormente no endpoint (/api/instalação/endereço/{cep}/{numero}) ou informaremos o endereço de instalação para ser adicionado ao nosso json principal (opção escolhida) na etapa 1.6 do fluxo sendo adicionado no parâmetro “enderecoInstalacao”. Segue print caso escolha consultar por número de instalação*
+*Será perguntado se existe uma UC para faturamento, caso exista será efetuado a consulta no endpoint (/api/instalacao/numero/{numeroInstalacao}):*
 
-
-![image](https://user-images.githubusercontent.com/124386955/221867855-d17bc5a7-9bda-44bc-bf1b-807805790855.png)
-
-
-
-*Segue print da consulta do cep e número:*
-
-
-![image](https://user-images.githubusercontent.com/124386955/221868056-a8689c92-3d2e-4c61-b8f3-efa29e9d15e5.png)
-
+![image](https://user-images.githubusercontent.com/124386955/236198093-138900b0-d84c-4622-bccd-140618ddb10c.png)
 
 
 ## 1.5 Solicitar Número do Projeto Aprovado 
 
  
-*Caso tenha sido consultado os dados através da UC (etapa 1.4), nessa etapa poderá ser alterado os valores dos seus dados*
+*Nesta etapa de aprovação prévia de projeto será iniciado um protocolo, número de atividade e nota de serviço.*
 
 
 
 ## 1.6 Informar Dados da Instalação 
 
-*citado na etapa 1.4*
+*Nesta etapa será necessário consultar o cep e número no endpoint (/api/instalação/endereço/{cep}/{numero}):*
+
+*Também o número prévio da atividade da atividade no endpoint (/api/criarprojeto/consultardadosprojetoprevio?numeroAtividadeProjetoPrevio={numeroAtividadeProjetoPrevio}):*
+
+ 
+![image](https://user-images.githubusercontent.com/124386955/236198436-79c9291c-1dba-44e5-b42d-c2cbff7ec259.png)
+
+*Também iremos consultar o endpoint (/api/internal/getendereco/{cep})*
+
+![image](https://user-images.githubusercontent.com/124386955/236198532-aa3baa32-70fd-4fd7-89c4-3d6790318857.png)
+
+
+
 
 ## 1.7 Informar Dados do Cliente Box Dados do Cliente 
 
-*Caso tenha sido consultado a UC na etapa 1.4 estas informações serão preenchidas automaticamente, caso ele não tenha preenchido nesta etapa devemos preencher os dados do cliente, seu local de instalação  e o contato comercial, caso necessário*
+*Iremos informar os dados do cliente, iniciando pelo endpoint (/api/parceironegocio/consultar/{documento}/{tipodocumento}) para validar o tipo de documento e se o mesmo está válido*
+
+![image](https://user-images.githubusercontent.com/124386955/236198610-d3eb716e-e42c-4152-8900-4a45dc2c4bd8.png)
+
 
 ## 1.8 Informar Dados de Carga
 
